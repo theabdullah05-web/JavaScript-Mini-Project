@@ -1,8 +1,8 @@
-# JavaScript Projects
+# DELTA JavaScript Mini-Project
 
-This repository contains small JavaScript projects built for learning and practicing web development concepts.
+This repository contains small JavaScript project built for learning and practicing web development concepts.
 
-## Projects
+## Project
 
 ### Simon Says
 An interactive browser-based application featuring:
