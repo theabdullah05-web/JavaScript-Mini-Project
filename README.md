@@ -1,4 +1,4 @@
-# DELTA JavaScript Mini-Project
+# JavaScript Mini-Project
 
 This repository contains small JavaScript project built for learning and practicing web development concepts.
 
